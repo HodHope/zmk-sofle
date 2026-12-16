@@ -26,7 +26,7 @@ layers:
   - I
   - O
   - P
-  - {t: ']', s: '}'}
+  - PT RBKT
   - $$mdi:apple-keyboard-caps$$
   - A
   - S
@@ -38,10 +38,10 @@ layers:
   - J
   - K
   - L
-  - {t: ;, s: ':'}
-  - {t: \, s: '|'}
+  - PT SEMI
+  - PT BACKSLASH
   - $$mdi:apple-keyboard-shift$$
-  - {t: '`', s: '~'}
+  - PT GRAVE
   - Z
   - X
   - C
@@ -52,7 +52,7 @@ layers:
   - M
   - {t: ',', s: <}
   - .
-  - {t: /, s: '?'}
+  - PT SLASH
   - $$mdi:volume-off$$
   - $$mdi:apple-keyboard-option$$
   - $$mdi:apple-keyboard-command$$
@@ -79,8 +79,8 @@ layers:
   - F9
   - F10
   - Alt+Ctl+2
-  - '@'
-  - {t: '`', s: '~'}
+  - PT AT
+  - PT GRAVE
   - $$mdi:mouse-left-click-outline$$
   - $$mdi:mouse-scroll-wheel$$
   - $$mdi:mouse-right-click-outline$$
@@ -90,10 +90,10 @@ layers:
   - KP 8
   - KP 9
   - {t: '$$mdi:transfer$$', type: trans}
-  - {t: '-', s: _}
-  - {t: Sft+-, s: Sft+_}
+  - PT MINUS
+  - PT UNDER
   - {t: '$$mdi:transfer$$', type: trans}
-  - '~'
+  - PT TILDE
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
@@ -103,8 +103,8 @@ layers:
   - KP 5
   - KP 6
   - {t: '$$mdi:transfer$$', type: trans}
-  - {t: '[', s: '{'}
-  - {t: ']', s: '}'}
+  - PT LBKT
+  - PT RBKT
   - {t: '$$mdi:transfer$$', type: trans}
   - RGB OFF
   - RGB ON
@@ -155,8 +155,8 @@ layers:
   - {t: '$$mdi:transfer$$', type: trans}
   - F11
   - F12
-  - _
-  - {t: '''', s: '"'}
+  - PT UNDER
+  - PT APOS
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
@@ -168,8 +168,8 @@ layers:
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
-  - '{'
-  - '}'
+  - PT LBRC
+  - PT RBRC
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
