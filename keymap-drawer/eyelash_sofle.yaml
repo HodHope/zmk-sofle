@@ -26,7 +26,7 @@ layers:
   - I
   - O
   - P
-  - PT GRAVE
+  - PT ACUTE
   - $$mdi:apple-keyboard-caps$$
   - A
   - S
@@ -80,7 +80,7 @@ layers:
   - F10
   - Alt+Ctl+2
   - PT AT
-  - PT GRAVE
+  - PT ACUTE
   - $$mdi:mouse-left-click-outline$$
   - $$mdi:mouse-scroll-wheel$$
   - $$mdi:mouse-right-click-outline$$
