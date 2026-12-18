@@ -1,0 +1,25 @@
+config ZMK_BT_PROFILE_LED
+    bool "Light one underglow LED to show the active Bluetooth profile"
+    default y if ZMK_SPLIT_ROLE_CENTRAL && ZMK_BLE && !ZMK_RGB_UNDERGLOW
+    depends on ZMK_BLE && LED_STRIP
+    select ZMK_EXT_POWER
+
+if ZMK_BT_PROFILE_LED
+
+config ZMK_BT_PROFILE_LED_FIRST_PIXEL
+    int "Strip index of the LED for profile 0 (profile N uses FIRST_PIXEL + N)"
+    default 0
+
+config ZMK_BT_PROFILE_LED_RED
+    int "Indicator red level (0-255)"
+    default 0
+
+config ZMK_BT_PROFILE_LED_GREEN
+    int "Indicator green level (0-255)"
+    default 40
+
+config ZMK_BT_PROFILE_LED_BLUE
+    int "Indicator blue level (0-255)"
+    default 120
+
+endif
